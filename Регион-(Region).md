@@ -4,7 +4,7 @@
 
 | Имя в онтологии | Описание |
 | ------------- | ------------- |
-| includeIn | Входит в один из Федеральных округов|
+| includedIn | Входит в один из Федеральных округов|
 | has subclass | Автономный округ (AutonomousOkrug)|
 | has subclass | Автономная область (AutonomousOblast)|
 | has subclass | Край (Kray)|
